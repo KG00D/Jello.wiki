@@ -3,7 +3,7 @@
 ## Boards
 * A logged in user can view all of their boards
 * * `GET api/boards`
-* A logged in user can view their individual board
+* A logged in user can view an individual board
 * * `GET api/boards/:id`
 * A logged in user can edit their board
 * * `PUT api/boards/:id`
