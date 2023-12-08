@@ -8,3 +8,6 @@ API routes that return JSON and that will be used by the frontend routes for acc
 Schema of the PostgresQL database
 ## [Redux State Outline]()
 Outline of how the Redux store is set up
+## [User Stories]()
+List of user stories for each feature and their respective acceptance criteria
+
