@@ -1,1 +1,10 @@
-Welcome to the Jello wiki!
+# Welcome to the Jello wiki!
+
+## [MVP List]()
+List of features needed for the minimum viable product (MVP)
+## [API Routes](https://github.com/KG00D/Jello/wiki/API-Routes)
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+## [Database Schema](https://github.com/KG00D/Jello/wiki/Database-Schema)
+Schema of the PostgresQL database
+## [Redux State Outline]()
+Outline of how the Redux store is set up
