@@ -5,6 +5,8 @@
 * * `GET api/boards`
 * A logged in user can view an individual board
 * * `GET api/boards/:id`
+* A logged in user can post a board
+* * `POST api/boards`
 * A logged in user can edit their board
 * * `PUT api/boards/:id`
 * A logged in user can delete their board
