@@ -3,6 +3,8 @@
 ## Boards
 * A logged in user can view all of their boards
 * * `GET api/boards`
+* A logged in user can view all boards shared with them
+* * 'GET api/boards/:userId
 * A logged in user can view an individual board
 * * `GET api/boards/:id`
 * A logged in user can create a board
