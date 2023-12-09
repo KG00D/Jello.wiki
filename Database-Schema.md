@@ -3,17 +3,17 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| email | string | not null |
-| password | string | not null |
+| email | string(255) | not null |
+| password | string(255) | not null |
 
 # Boards 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| name | string | not null |
+| name | string(64) | not null |
 | visibility | boolean | |
-| backgroundImageId | int | not null |
+| backgroundImage | string(255) | not null |
 | userId | int | not null |
 
 * `userId` references `users` table
@@ -23,7 +23,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| title | string | not null |
+| title | string(64) | not null |
 | boardId | int | not null |
 
 * `boardId` references `boards` table
@@ -33,11 +33,10 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| description | text | |
-| boardId | int | not null |
+| name | string(64) | not null |
+| description | text(1000) | |
 | listId | int | not null |
 
-* `boardId` references `boards` table
 * `listId ` references `lists` table
 
 # Comments
@@ -45,18 +44,14 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| commentText | text | not null |
+| commentText | text(1000) | not null |
 | userId | int | not null |
-| boardId | int | not null |
-| listId | int | not null |
 | cardId | int | not null |
 
 * `userId` references `users` table
-* `boardId` references `boards` table
-* `listId ` references `lists` table
 * `cardId ` references `cards` table
 
-# UserBoard
+# UserBoards
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
