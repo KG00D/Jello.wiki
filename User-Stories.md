@@ -27,7 +27,7 @@
 ### Bonus: Drag and Drop
 * As a user, I want to drag and drop cards between boards and lists, so that I can easily reorganize tasks and priorities.
 
-## Bonus: Labels
+### Bonus: Labels
 * As a user, I want to view all labels on a card, so that I can quickly understand its categorization or status.
 * As a user, I want to create labels for cards and add them, so that I can categorize and prioritize tasks efficiently.
 * As a user, I want to update or delete labels from cards, so that I can adjust categorizations as the project evolves.
