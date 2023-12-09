@@ -3,7 +3,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| email | string(255) | not null |
+| email | string(255) | not null, unique |
 | password | string(255) | not null |
 
 # Boards 
