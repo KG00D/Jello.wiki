@@ -1,6 +1,6 @@
 # Welcome to the Jello wiki!
 
-## [MVP List]()
+## [MVP List](https://github.com/KG00D/Jello/wiki/MVP-List)
 List of features needed for the minimum viable product (MVP)
 ## [API Routes](https://github.com/KG00D/Jello/wiki/API-Routes)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
