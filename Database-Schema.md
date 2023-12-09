@@ -23,7 +23,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| title | string(64) | not null |
+| title | string(20) | not null |
 | boardId | int | not null |
 
 * `boardId` references `boards` table
