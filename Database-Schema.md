@@ -1,3 +1,7 @@
+
+![Schema v1](https://github.com/KG00D/Jello/assets/81718345/e5f011ce-27ae-4214-885f-4744ae051984)
+
+
 # Users
 
 | Column Name | Data Type | Details |
