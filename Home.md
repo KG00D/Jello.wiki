@@ -6,7 +6,7 @@ List of features needed for the minimum viable product (MVP)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 ## [Database Schema](https://github.com/KG00D/Jello/wiki/Database-Schema)
 Schema of the PostgresQL database
-## [Redux State Outline]()
+## [Redux State Outline (Coming soon..)]()
 Outline of how the Redux store is set up
 ## [User Stories](https://github.com/KG00D/Jello/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
