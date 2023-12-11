@@ -41,7 +41,7 @@
 | --- | --- | --- |
 | id | int | PK, not null |
 | name | string(64) | not null |
-| description | text(1000) | |
+| description | text(1000) | not null |
 | listId | int | not null |
 
 * `listId ` references `lists` table
