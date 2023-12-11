@@ -8,7 +8,10 @@
 | --- | --- | --- |
 | id | int | PK, not null |
 | email | string(255) | not null, unique |
-| password | string(255) | not null |
+| username | string(64) | not null, unique |
+| firstName | string(64) | not null |
+| lastName | string(64) | not null |
+| hashed_password | string(255) | not null |
 
 # Boards 
 
@@ -16,7 +19,7 @@
 | --- | --- | --- |
 | id | int | PK, not null |
 | name | string(64) | not null |
-| visibility | boolean | |
+| isPublic | boolean | not null |
 | backgroundImage | string(255) | not null |
 | userId | int | not null |
 
@@ -62,7 +65,6 @@
 | id | int | PK, not null |
 | userId | int | not null |
 | boardId | int | not null |
-| isAdmin | boolean | |
 
 * `userId` references `users` table
 * `boardId` references `boards` table
@@ -76,4 +78,14 @@
 | cardId | int | not null |
 
 * `memberId ` references `users` table
+* `cardId ` references `cards` table
+
+# CardLabels
+
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | int | PK, not null |
+| cardId | int | not null |
+| cardColor | string(20) | not null |
+
 * `cardId ` references `cards` table
