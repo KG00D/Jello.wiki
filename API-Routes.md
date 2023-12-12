@@ -10,7 +10,7 @@
     * Error Response - Invalid Username or Email (500):
     * ![Screenshot 2023-12-11 at 4 42 49 PM](https://github.com/KG00D/Jello/assets/117706901/be7d0690-3e1a-4f6c-bff7-bab67f95824e)
 
-##Log In
+## Log In
 * An existing user can log in
   * 'POST api/session'
     * Successful Response (200):
@@ -18,13 +18,19 @@
     * Error Response - Invalid Credentials (401):
     * ![Screenshot 2023-12-11 at 4 45 44 PM](https://github.com/KG00D/Jello/assets/117706901/9b272a86-c0ba-4178-96d8-c5bd4724d2dd)
 
-##Get Current User
+## Get Current User
 * Get the current user
   * 'GET api/session'
     * Successful Response - Logged In User (200):
     * ![Screenshot 2023-12-11 at 4 49 03 PM](https://github.com/KG00D/Jello/assets/117706901/ad06613d-11e9-455d-90d2-aa83f7b5c8f7)
     * Successful Response - No Logged In User (200):
     * ![Screenshot 2023-12-11 at 4 50 04 PM](https://github.com/KG00D/Jello/assets/117706901/b937cd75-d37d-4e71-8321-d1724c4dace6)
+
+## Get All Users
+* Get all users
+  * 'GET api/users'
+    * Successful Response (200):
+    * ![Screenshot 2023-12-11 at 5 10 51 PM](https://github.com/KG00D/Jello/assets/117706901/022994a2-32fa-4fc5-bb23-610ddcadcee9)
 
 
 ## Boards
