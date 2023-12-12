@@ -2,90 +2,90 @@
 ![Schema v2](https://github.com/KG00D/Jello/assets/81718345/e1f95b44-f4b3-4531-b4c2-d167d425247b)
 
 
-# Users
+# users
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
 | email | string(255) | not null, unique |
 | username | string(64) | not null, unique |
-| firstName | string(64) | not null |
-| lastName | string(64) | not null |
+| first_name | string(64) | not null |
+| last_name | string(64) | not null |
 | hashed_password | string(255) | not null |
 
-# Boards 
+# boards 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
 | name | string(64) | not null |
-| isPublic | boolean | not null |
-| backgroundImage | string(255) | not null |
-| userId | int | not null |
+| is_public | boolean | not null |
+| background_image | string(255) | not null |
+| user_id | int | not null |
 
-* `userId` references `users` table
+* `user_id` references `users` table
 
-# Lists
+# lists
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
 | title | string(20) | not null |
-| boardId | int | not null |
+| board_id | int | not null |
 
-* `boardId` references `boards` table
+* `board_id` references `boards` table
 
-# Cards 
+# cards 
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
 | name | string(64) | not null |
 | description | text(1000) | not null |
-| listId | int | not null |
+| list_id | int | not null |
 
-* `listId ` references `lists` table
+* `list_id` references `lists` table
 
-# Comments
-
-| Column Name | Data Type | Details |
-| --- | --- | --- |
-| id | int | PK, not null |
-| commentText | text(1000) | not null |
-| userId | int | not null |
-| cardId | int | not null |
-
-* `userId` references `users` table
-* `cardId ` references `cards` table
-
-# UserBoards
+# comments
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| userId | int | not null |
-| boardId | int | not null |
+| comment_text | text(1000) | not null |
+| user_id | int | not null |
+| card_id | int | not null |
 
-* `userId` references `users` table
-* `boardId` references `boards` table
+* `user_id` references `users` table
+* `card_id` references `cards` table
 
-# CardMembers
-
-| Column Name | Data Type | Details |
-| --- | --- | --- |
-| id | int | PK, not null |
-| memberId | int | not null |
-| cardId | int | not null |
-
-* `memberId ` references `users` table
-* `cardId ` references `cards` table
-
-# CardLabels
+# userboards
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | int | PK, not null |
-| cardId | int | not null |
-| cardColor | string(20) | not null |
+| user_id | int | not null |
+| board_id | int | not null |
 
-* `cardId ` references `cards` table
+* `user_id` references `users` table
+* `board_id` references `boards` table
+
+# cardusers
+
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | int | PK, not null |
+| user_id | int | not null |
+| card_id | int | not null |
+
+* `user_id` references `users` table
+* `card_id` references `cards` table
+
+# cardlabels
+
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | int | PK, not null |
+| card_id | int | not null |
+| card_color | string(20) | not null |
+
+* `card_id` references `cards` table
