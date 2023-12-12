@@ -1,5 +1,5 @@
 
-![Schema v1](https://github.com/KG00D/Jello/assets/81718345/e5f011ce-27ae-4214-885f-4744ae051984)
+![Schema v2](https://github.com/KG00D/Jello/assets/81718345/e1f95b44-f4b3-4531-b4c2-d167d425247b)
 
 
 # Users
