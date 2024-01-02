@@ -121,7 +121,7 @@
 * A logged in user can view all cards on a board/list
   * `GET api/lists/:id/cards`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 32 08 PM](https://github.com/KG00D/Jello/assets/117706901/73d60a9b-029d-42fc-a40f-9d05b5154e32)
+    * <img width="549" alt="Screenshot 2024-01-02 at 3 29 39 PM" src="https://github.com/KG00D/Jello/assets/117706901/ae4c8fd4-8d35-4e91-beef-995fe1eb7bef">
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
@@ -129,9 +129,9 @@
 * A logged in user can create a card associated with a list and board
   * `POST api/lists/:id/cards`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 32 36 PM](https://github.com/KG00D/Jello/assets/117706901/d7243ced-e236-4d4e-a12a-da43311163ec)
+    * <img width="523" alt="Screenshot 2024-01-02 at 3 30 10 PM" src="https://github.com/KG00D/Jello/assets/117706901/8636e44a-8cf7-4743-aa3d-b61799ab903b">
     * Error Response - Body Validation Errors (400):
-    * <img width="391" alt="Screenshot 2023-12-07 at 8 07 17 PM" src="https://github.com/KG00D/Jello/assets/117706901/03ee74ca-0ef4-4a0d-ab6e-22a1e6c788c2">
+    * <img width="342" alt="Screenshot 2024-01-02 at 3 30 44 PM" src="https://github.com/KG00D/Jello/assets/117706901/fdf0a5ed-878f-4016-a275-c7aea4673128">
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
