@@ -50,3 +50,4 @@ This component lives on the Edit Card component, showing the User any comments t
 This component replaces a selected Comment when the Comment's edit button is clicked. It allows the User to edit a Comment, assuming they were the one that posted that Comment. 
 
 ### Delete Comment
+This component only shows when a Comment's delete button is clicked. It prompts the User to delete a Comment, assuming they were the one that posted that Comment. 
