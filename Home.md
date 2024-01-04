@@ -12,4 +12,3 @@ API routes that return JSON and that will be used by the frontend routes for acc
 List of user stories for each feature and their respective acceptance criteria
 ## [Redux State Outline](https://github.com/KG00D/Jello/wiki/Redux-State-Outline)
 Outline of how the Redux store is set up
-(Coming soon..)
