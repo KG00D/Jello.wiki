@@ -3,7 +3,7 @@
 ## [MVP List](https://github.com/KG00D/Jello/wiki/MVP-List)
 List of features needed for the minimum viable product (MVP)
 ## [React Components](https://github.com/KG00D/Jello/wiki/React-Components)
-List of React components used to render the website (Coming soon...)
+List of React components used to render the website 
 ## [Database Schema](https://github.com/KG00D/Jello/wiki/Database-Schema)
 Schema of the PostgresQL database
 ## [API Routes](https://github.com/KG00D/Jello/wiki/API-Routes)
