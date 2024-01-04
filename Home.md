@@ -14,4 +14,4 @@ List of user stories for each feature and their respective acceptance criteria
 Outline of how the Redux store is set up
 
 
-## Check out the original site at [Trello](trello.com)
+## Check out the original site at [Trello](www.trello.com)
