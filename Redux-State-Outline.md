@@ -71,6 +71,22 @@ boards: {
         }
 ```
 
+### Cards
+```
+cards: {
+        Card: {
+               created_at
+               description
+               id
+               list_id
+               name
+               updated_at
+               boardId
+               listId
+              }
+       }
+```
+
 ### Comments
 ```
 comments: {
@@ -88,20 +104,4 @@ comments: {
                                    }
                }
           }
-```
-
-### Cards
-```
-cards: {
-        Card: {
-               created_at
-               description
-               id
-               list_id
-               name
-               updated_at
-               boardId
-               listId
-              }
-       }
 ```
