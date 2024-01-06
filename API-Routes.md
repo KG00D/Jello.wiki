@@ -35,26 +35,20 @@
 
 ## Boards
 * A logged in user can view all of their boards
-  * `GET api/boards`
+  * `GET api/boards/session`
     * Successful Response (200): 
-    * ![Screenshot 2023-12-11 at 4 26 35 PM](https://github.com/KG00D/Jello/assets/117706901/9960ad37-3441-464a-8dad-9894fc738c31)
+    * ![image](https://github.com/KG00D/Jello/assets/121763161/6de12ae6-a054-44ac-aad0-5b28b351a5cb)
 
-* A logged in user can view all boards shared with them
-  * `GET api/boards/:userId`
-    * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 26 35 PM](https://github.com/KG00D/Jello/assets/117706901/9960ad37-3441-464a-8dad-9894fc738c31)
 * A logged in user can view an individual board
   * `GET api/boards/:id`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 28 33 PM](https://github.com/KG00D/Jello/assets/117706901/64583106-1ecd-47f0-8b1a-b5139c31e060)
-    * Error Response (403):
-    * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
-    * Error Response (404):
-    * <img width="369" alt="Screenshot 2023-12-07 at 8 17 43 PM" src="https://github.com/KG00D/Jello/assets/117706901/f94943d1-e24e-4f00-a216-5258cbef7e5c">
+    * ![image](https://github.com/KG00D/Jello/assets/121763161/556ef9af-a772-4ddc-ba36-1e75fafae503)
+
 * A logged in user can create a board
   * `POST api/boards`
+    * ![image](https://github.com/KG00D/Jello/assets/121763161/eefab4e1-336e-4886-93fe-66a3ea911c3e)
     * Successful Response (201):
-    * ![Screenshot 2023-12-11 at 4 29 20 PM](https://github.com/KG00D/Jello/assets/117706901/2dd2cd44-4eb1-4edc-9721-a316ea075aa8)
+    * ![image](https://github.com/KG00D/Jello/assets/121763161/ad4ac73c-4d26-4739-9b42-ac0447679517)
     * Error Response - Body Validation Errors (404):
     * <img width="551" alt="Screenshot 2023-12-07 at 7 59 27 PM" src="https://github.com/KG00D/Jello/assets/117706901/f6d996e8-c17e-4c6f-ab72-e776add1aad9">
     * Error Response - Unauthorized(403):
