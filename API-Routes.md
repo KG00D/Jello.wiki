@@ -153,7 +153,7 @@
 * A logged in user can view all comments on a card
   * `GET api/cards/:id/comments`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 33 39 PM](https://github.com/KG00D/Jello/assets/117706901/cc58038c-aa0a-45d3-a349-8d6877036100)
+    * ![Screenshot 2024-01-06 130733](https://github.com/KG00D/Jello/assets/81718345/172ace06-4d49-4b7f-b47f-2b1b6d1e1232)
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
@@ -161,17 +161,17 @@
 * A logged in user can create comments on a card
   * `POST api/cards/:id/comments`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 34 02 PM](https://github.com/KG00D/Jello/assets/117706901/e49c73b9-e0d2-46e8-a361-1470c6b2cff3)
+    * ![Screenshot 2024-01-06 130753](https://github.com/KG00D/Jello/assets/81718345/16c6b62b-3d79-4fce-8b6f-402dfe9abc0f)
     * Error Response - Body Validation Errors (400):
     * <img width="491" alt="Screenshot 2023-12-07 at 8 11 41 PM" src="https://github.com/KG00D/Jello/assets/117706901/c8685be8-d0ef-4321-9847-90459603d696">
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
     * <img width="346" alt="Screenshot 2023-12-07 at 8 21 34 PM" src="https://github.com/KG00D/Jello/assets/117706901/39ec876e-f1d1-4076-ad46-e6619d65a9b0">
-* A logged in user can update comments on a card
+    * A logged in user can update comments on a card
   * `PUT api/comments/:id`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 34 02 PM](https://github.com/KG00D/Jello/assets/117706901/e49c73b9-e0d2-46e8-a361-1470c6b2cff3)
+    * ![Screenshot 2024-01-06 130846](https://github.com/KG00D/Jello/assets/81718345/2b49d2f5-8c40-4af8-b40a-81ac745939ea)
     * Error Response - Body Validation Errors (400):
     * <img width="491" alt="Screenshot 2023-12-07 at 8 11 41 PM" src="https://github.com/KG00D/Jello/assets/117706901/c8685be8-d0ef-4321-9847-90459603d696">
     * Error Response - Unauthorized(403):
