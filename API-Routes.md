@@ -62,7 +62,7 @@
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
-    * <img width="369" alt="Screenshot 2023-12-07 at 8 17 43 PM" src="https://github.com/KG00D/Jello/assets/117706901/f94943d1-e24e-4f00-a216-5258cbef7e5c">
+      * 404
 * A logged in user can delete their board
   * `DELETE api/boards/:id`
     * Successful Response (200):
