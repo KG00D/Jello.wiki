@@ -77,7 +77,7 @@
 * A logged in user can view lists for each associated board
   * `GET api/boards/:id/lists`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 30 12 PM](https://github.com/KG00D/Jello/assets/117706901/2cc729f9-94c3-49a7-b905-bee0d205aa4b)
+    * ![image](https://github.com/KG00D/Jello/assets/33107816/e728cb23-c9a3-4409-8c6d-aaf74c3ceb9a)
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
