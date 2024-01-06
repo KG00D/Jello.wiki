@@ -49,7 +49,7 @@
     * Successful Response (201):
     * ![image](https://github.com/KG00D/Jello/assets/121763161/ad4ac73c-4d26-4739-9b42-ac0447679517)
     * Error Response - Body Validation Errors (404):
-    * 404
+      * 404
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
 * A logged in user can edit their board
@@ -58,7 +58,7 @@
     * Successful Response (200):
     * ![image](https://github.com/KG00D/Jello/assets/121763161/70d98036-8dbf-4560-a131-9473f96bfc86)
     * Error Response - Body Validation Errors (404):
-    * 404
+      * 404
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
@@ -70,7 +70,7 @@
     * Error Response (403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
     * Error Response (404):
-    * 404
+      * 404
 
 
 ## Lists
