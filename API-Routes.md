@@ -4,7 +4,7 @@
 * A new user can sign up
   * 'POST api/users'
     * Successful Response (201):
-    * ![Screenshot 2023-12-11 at 4 38 31 PM](https://github.com/KG00D/Jello/assets/117706901/a5cb119a-f566-4717-8839-ab77ffe84944)
+    * <img width="289" alt="Screenshot 2024-01-06 at 10 03 24 AM" src="https://github.com/KG00D/Jello/assets/117706901/8f720ab6-23c6-4feb-995b-06b0ad5fc450">
     * Error Response - Body Validation Errors (404):
     * ![Screenshot 2023-12-11 at 4 41 42 PM](https://github.com/KG00D/Jello/assets/117706901/10203d57-44db-415b-acd8-41bcb84f1a42)
     * Error Response - Invalid Username or Email (500):
@@ -22,7 +22,7 @@
 * Get the current user
   * 'GET api/session'
     * Successful Response - Logged In User (200):
-    * ![Screenshot 2023-12-11 at 4 49 03 PM](https://github.com/KG00D/Jello/assets/117706901/ad06613d-11e9-455d-90d2-aa83f7b5c8f7)
+    * <img width="289" alt="Screenshot 2024-01-06 at 10 03 24 AM" src="https://github.com/KG00D/Jello/assets/117706901/8f720ab6-23c6-4feb-995b-06b0ad5fc450">
     * Successful Response - No Logged In User (200):
     * ![Screenshot 2023-12-11 at 4 50 04 PM](https://github.com/KG00D/Jello/assets/117706901/b937cd75-d37d-4e71-8321-d1724c4dace6)
 
@@ -30,8 +30,7 @@
 * Get all users
   * 'GET api/users'
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 5 10 51 PM](https://github.com/KG00D/Jello/assets/117706901/022994a2-32fa-4fc5-bb23-610ddcadcee9)
-
+    * <img width="350" alt="Screenshot 2024-01-06 at 10 04 59 AM" src="https://github.com/KG00D/Jello/assets/117706901/92bc51ec-d8c0-4570-a6ae-40c0cce439bd">
 
 ## Boards
 * A logged in user can view all of their boards
