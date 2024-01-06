@@ -55,9 +55,10 @@
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
 * A logged in user can edit their board
   * `PUT api/boards/:id`
+    * ![image](https://github.com/KG00D/Jello/assets/121763161/3092fe82-e587-43a8-aba1-3916786eb02b)
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 29 20 PM](https://github.com/KG00D/Jello/assets/117706901/2dd2cd44-4eb1-4edc-9721-a316ea075aa8)
-    *Error Response - Body Validation Errors (404):
+    * ![image](https://github.com/KG00D/Jello/assets/121763161/70d98036-8dbf-4560-a131-9473f96bfc86)
+    * Error Response - Body Validation Errors (404):
     * <img width="395" alt="Screenshot 2023-12-07 at 7 32 49 PM" src="https://github.com/KG00D/Jello/assets/117706901/6e4be708-7c23-4478-8e1e-947073856b79">
     * Error Response - Unauthorized(403):
     * <img width="271" alt="Screenshot 2023-12-07 at 7 52 40 PM" src="https://github.com/KG00D/Jello/assets/117706901/d9ee647c-d577-4375-b243-26d5b3220d98">
