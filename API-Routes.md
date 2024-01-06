@@ -85,7 +85,7 @@
 * A logged in user can create a list for an associated board
   * `POST api/boards/:id/lists`
     * Successful Response (200):
-    * ![Screenshot 2023-12-11 at 4 31 05 PM](https://github.com/KG00D/Jello/assets/117706901/e97ec1e9-3e21-48fb-a1ef-c67cd5ed1624)
+    * <img width="362" alt="Screenshot 2024-01-06 at 11 32 02 AM" src="https://github.com/KG00D/Jello/assets/117706901/fe1470d6-2ddd-4086-b32f-94589b1d208a">
     * Error Response - Body Validation Errors (400):
     * <img width="360" alt="Screenshot 2023-12-07 at 8 02 46 PM" src="https://github.com/KG00D/Jello/assets/117706901/dfa4f454-ac91-47b2-a936-3b3dcc894778">
     * Error Response - Unauthorized(403):
@@ -95,7 +95,7 @@
 * A logged in user can edit a list for an associated board
   * `PUT api/lists/:id`
     * Successful Response (200):
-   * ![Screenshot 2023-12-11 at 4 31 05 PM](https://github.com/KG00D/Jello/assets/117706901/e97ec1e9-3e21-48fb-a1ef-c67cd5ed1624)
+    * <img width="362" alt="Screenshot 2024-01-06 at 11 32 02 AM" src="https://github.com/KG00D/Jello/assets/117706901/fe1470d6-2ddd-4086-b32f-94589b1d208a">
     * Error Response - Body Validation Errors (400):
     * <img width="360" alt="Screenshot 2023-12-07 at 8 02 46 PM" src="https://github.com/KG00D/Jello/assets/117706901/dfa4f454-ac91-47b2-a936-3b3dcc894778">
     * Error Response - Unauthorized(403):
