@@ -12,7 +12,7 @@ Jello is an intuitive kan-ban style, task tracking software for collaborators to
 * Users can create new Kanban-style project boards. 
 * Users can edit their boards. 
 * Users can delete their boards. 
-* Users can select a background image for their board.
+* Users can select a background color for their board.
 
 ### Lists
 * Users can view lists on each associated board. 
