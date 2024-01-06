@@ -5,7 +5,6 @@
 * As a user, I want to delete my boards, so that I can remove projects that are no longer relevant or needed.
 * As a user, I want to see boards that I own and boards shared with me, so that I can differentiate between my personal projects and collaborative efforts.
 * As a user, I want the ability to edit or delete a board if I am the owner, to maintain control over the content and structure of my projects.
-* As a user, I want the ability to add another user to collaborate on the board that I own.
 
 ### Lists
 * As a user, I want to view lists on each associated board, so that I can easily see how tasks are categorized within a project.
